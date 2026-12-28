@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## 5.1.22
+
+### Changed
+
+- Static data from game build 19.32.20. Blizzard Axe is now in `RAW_UNITS`, `HERO_EQUIPMENT` and the upgrade and rushed totals: it's live in the game, at max level 33. Shield Brooch is still left out.
+
 ## 5.1.21
 
 ### Added
